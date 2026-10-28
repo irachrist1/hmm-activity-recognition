@@ -1,0 +1,30 @@
+recording_id,activity,split,trim_start_s,trim_end_s,video,notes
+standing_03,standing,train,2.0,12.0,standing4.mov,terrace; phone at waist
+standing_04,standing,train,2.0,10.0,standing3.mov,terrace; phone at waist
+standing_05,standing,train,2.0,11.0,standing2.mov,terrace; phone at waist
+standing_06,standing,train,2.0,11.0,standing.mov,exported as walking; video and signal show standing
+walking_02,walking,train,1.0,13.0,walking3.mov,terrace; phone at waist
+walking_03,walking,train,0.5,11.5,walking2.mov,terrace; phone at waist
+mixed_01,mixed,train,0.5,23.3,walking .mov,walked then stopped and stood; segments in segments.csv; burst after 23.5 s dropped (no video to confirm it)
+jumping_03,jumping,train,0.5,9.0,jumping4.mov,terrace; phone at waist
+jumping_04,jumping,train,1.0,11.0,jumping3.mov,terrace; phone at waist
+jumping_05,jumping,train,0.5,10.5,jumping2.mov,jumping stops at ~12 s
+still_02,still,train,2.0,12.0,standing phone in view4.mov,phone flat on terrace table
+still_03,still,train,2.0,12.0,standing phone in view3.mov,phone flat on terrace table
+still_04,still,train,3.0,13.0,standing phone in view2.mov,phone flat on terrace table
+standing_07,standing,test,1.0,9.0,,later block (~10 min after training block)
+standing_08,standing,test,1.0,8.0,,later block
+standing_09,standing,test,1.0,7.0,,later block; movement at 7 s
+standing_10,standing,test,3.0,8.9,,later block; handling until 3 s
+walking_04,walking,test,1.0,8.7,,later block
+walking_05,walking,test,0.5,8.8,,later block
+walking_06,walking,test,0.5,8.1,,later block
+walking_07,walking,test,0.5,9.0,,later block
+jumping_06,jumping,test,3.0,8.9,,later block; jumping starts ~2.5 s
+still_05,still,test,2.0,12.0,standing phone in view.mov,separate session; not used in training
+standing_01,standing,test_indoor,1.0,22.0,old/standing-01.mov,morning; indoors; phone at chest
+standing_02,standing,test_indoor,2.0,11.0,old/standing-02.mov,morning; indoors; phone at chest
+walking_01,walking,test_indoor,0.5,13.0,old/walking-01.mov,morning; indoors; phone at chest
+jumping_01,jumping,test_indoor,4.0,18.5,old/jumping-01.mov,morning; indoors; jumping builds up over the first 4 s
+jumping_02,jumping,test_indoor,3.0,12.0,old/jumping-02.mov,morning; indoors
+still_01,still,test_indoor,9.0,25.0,old/still-01.mov,morning; indoors; 0-9 s is placing the phone

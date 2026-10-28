@@ -1,0 +1,133 @@
+{
+  "overall_accuracy": 1.0,
+  "per_activity": [
+    {
+      "activity": "standing",
+      "windows": 22,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "activity": "walking",
+      "windows": 26,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "activity": "jumping",
+      "windows": 4,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "activity": "still",
+      "windows": 9,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "accuracy": 1.0
+    }
+  ],
+  "confusion": [
+    [
+      22,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      26,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      9
+    ]
+  ],
+  "transition": [
+    [
+      0.975,
+      0.0083,
+      0.0083,
+      0.0083
+    ],
+    [
+      0.0303,
+      0.9545,
+      0.0076,
+      0.0076
+    ],
+    [
+      0.0104,
+      0.0104,
+      0.9688,
+      0.0104
+    ],
+    [
+      0.0098,
+      0.0098,
+      0.0098,
+      0.9706
+    ]
+  ],
+  "initial": [
+    0.3077,
+    0.2308,
+    0.2308,
+    0.2308
+  ],
+  "em_iterations": 2,
+  "log_likelihood": [
+    501.373,
+    516.965,
+    516.965
+  ],
+  "train_windows": 123,
+  "test_windows": 61,
+  "indoor": {
+    "overall_accuracy": 1.0,
+    "per_activity": [
+      {
+        "activity": "standing",
+        "windows": 17,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "accuracy": 1.0
+      },
+      {
+        "activity": "walking",
+        "windows": 9,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "accuracy": 1.0
+      },
+      {
+        "activity": "jumping",
+        "windows": 17,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "accuracy": 1.0
+      },
+      {
+        "activity": "still",
+        "windows": 9,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "accuracy": 1.0
+      }
+    ],
+    "windows": 52
+  }
+}
